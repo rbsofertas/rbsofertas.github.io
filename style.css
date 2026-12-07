@@ -32,3 +32,4 @@ footer{background:var(--navy);color:#b9cbe0;font-size:.85rem;margin-top:30px}foo
 .tip{max-width:720px;margin:0 auto;background:#fff;border-radius:16px;padding:28px;box-shadow:0 1px 3px rgba(16,38,63,.1)}
 .crumb{font-size:.85rem;color:#5b6475;margin:0}.lead{font-size:1.1rem}.tiplist li{margin:8px 0}
 .cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:12px;padding:16px 18px;margin:22px 0 10px}.cta p{margin:0 0 10px}
+.tcard[hidden]{display:none}
