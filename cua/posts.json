@@ -1,4 +1,10 @@
 {
   "_info": "Cua de posts per al canal de Telegram. El bot del PC d'en Xavi la llegeix cada dia a les 6:00 i publica els pendents a hores aleatòries fins a les 6:30. Cada post: id únic (AAAA-MM-DD-n), data (AAAA-MM-DD, quan es va comprovar el preu) i text (el post tal qual). Els publicats es poden esborrar o deixar: el bot recorda els id. Posts amb més de 2 dies no es publiquen.",
-  "posts": []
+  "posts": [
+    {
+      "id": "2026-12-08-1",
+      "data": "2026-12-08",
+      "text": "🚴 Casco Specialized Propero IV MIPS (negro) — 135,99 €\nPrecio habitual: 189 € en otras tiendas. Ahorras 53 € (-28 %).\n\nCasco de carretera semiaero con MIPS, ligero y bien ventilado.\n\nTienda: bike-components\nhttps://www.bike-components.com/es-es/p/casco-propero-iv-mips-94035\n\nComprobado el 08/12 por la mañana. El precio puede cambiar. #bici"
+    }
+  ]
 }
