@@ -1,4 +1,4 @@
 {
-  "_info": "Cua de posts per al canal de Telegram. El bot del PC d'en Xavi la llegeix cada dia a les 6:00 i publica els pendents a hores aleatòries fins a les 6:30. Cada post: id únic (AAAA-MM-DD-n), data (AAAA-MM-DD, quan es va comprovar el preu) i text (el post tal qual). No esborrar els publicats fa falta: el bot recorda els id. Posts amb més de 2 dies no es publiquen.",
+  "_info": "Cua de posts per al canal de Telegram. El bot del PC d'en Xavi la llegeix cada dia a les 6:00 i publica els pendents a hores aleatòries fins a les 6:30. Cada post: id únic (AAAA-MM-DD-n), data (AAAA-MM-DD, quan es va comprovar el preu) i text (el post tal qual). Els publicats es poden esborrar o deixar: el bot recorda els id. Posts amb més de 2 dies no es publiquen.",
   "posts": []
 }
